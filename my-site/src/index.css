@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Marhey:wght@300..700&family=Shrikhand&display=swap');
+
+:root {
+  --main: #ff8aff;
+  --secondary: #8afd6a;
+  --light: #ffdaf6;
+  --dark: #170a30;
+}
+
+body {
+  margin: 0;
+  background: var(--light);
+  color: var(--dark);
+}
+
+h1,
+h2 {
+  color: var(--main);
+}
+
+button {
+  background: var(--main);
+  color: var(--light);
+  border: 2px solid var(--dark);
+}
