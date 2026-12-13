@@ -3,7 +3,7 @@ import heroImg from './assets/hero.png'
 import Hero from "./components/Hero" 
 import About from "./components/About"
 import Resources from './components/Resources'
-import Contact from './components/contact'
+import Contact from './components/Contact'
 const chapters = [Hero, About, Resources, Contact ]
 
 export default function App() {
